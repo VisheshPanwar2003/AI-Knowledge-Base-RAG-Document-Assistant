@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Secrets
+.env
+
+# Vector DB Persistence
+rag-service/chroma_data/
+
+# Node / React (for later stages)
+node_modules/
+dist/
